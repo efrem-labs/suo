@@ -2,11 +2,11 @@
 
 SUO helps you review photos, video and speech for signs of AI generation on your iPhone. Media analysis and supported provenance checks run on the device. Built by EFREM Labs.
 
-[Product website](https://suo-website.pages.dev/) · [中文官网](https://suo-website.pages.dev/zh/) · [Feedback](https://github.com/efrem-labs/suo/issues)
+[Product website](https://suo.efremlee.com/) · [中文官网](https://suo.efremlee.com/zh/) · [Feedback](https://github.com/efrem-labs/suo/issues)
 
-[![Rain-night pursuit, the SUO launch film](media/poster.jpg)](https://suo-website.pages.dev/#film)
+[![Rain-night pursuit, the SUO launch film](media/poster.jpg)](https://suo.efremlee.com/#film)
 
-[Watch the launch film on the website](https://suo-website.pages.dev/#film) or [download the full-width film](media/launch.mp4) (43 seconds, 2624 × 1080).
+[Watch the launch film on the website](https://suo.efremlee.com/#film) or [download the full-width film](media/launch.mp4) (43 seconds, 2624 × 1080).
 
 ## Try the evidence from the film
 
